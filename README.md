@@ -4,6 +4,9 @@ A straightforward, user-friendly inventory management system built with Python F
 
 ## Features
 
+https://github.com/user-attachments/assets/39ed001d-cedf-4b18-adab-42c3fccc6d91
+
+
 - **Product Management**: Add, edit, and track products with SKUs, descriptions, and supplier information
 - **Supplier Management**: Maintain supplier contact information and details
 - **Stock Tracking**: Record receipts, issues, and adjustments with automatic stock level updates
